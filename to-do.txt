@@ -1,1 +1,10 @@
 joo sellaseet, cs2 port mut textuurit iha vituilla / groupattuna yhteen osa joten onnee siihe
+
+2026-12-17 (CS2 workshop test, item 3857426723):
+- liikkahalli: doors missing in game (doorway is empty). Probably the re-added dz_doors liikkaovi_ovi1/2/3 (metal_door_005), check that they spawn/are visible
+- köskä: z-fighting (overlapping surfaces flicker)
+- black flat polygon floating in the sky, seen from outside the map (unknown, find out what it is)
+- most doors: you can see under them (gap between door bottom and floor). Check door heights/origins (metal_door_112, rural_door_1 were re-rotated in the CS2 fix)
+- buying: can't buy guns for the first ~9 s of a round, works once the timer hits 10 s; buy time also feels long. Map has a logic_auto -> point_servercommand "mp_freezetime 10" on map spawn (old CS:GO setup), possibly related
+- windows: the corridor windows (row of outside windows, see screenshot 2026-12-17) break when shot but should be unbreakable
+- dark room: a room near bombsite A is almost pitch black (screenshot 2026-12-17). Possibly from the 2026-12-16 light fix (CS:GO no-falloff lights were converted to normal falloff, so far corners got darker); add/raise lights there

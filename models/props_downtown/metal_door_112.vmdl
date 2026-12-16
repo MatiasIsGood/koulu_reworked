@@ -114,12 +114,12 @@
 							{
 								_class = "Bone"
 								name = "metal_door_112_reference"
-								origin = [ -0.771387, -64.0, 0.0 ]
+								origin = [ 0.000000, -0.771387, -64.000000 ]
 								angles = [ -0.0, 0.0, 0.0 ]
 								do_not_discard = false
 							},
 						]
-						origin = [ 0.771387, 64.0, 0.0 ]
+						origin = [ 0.000000, 0.771387, 64.000000 ]
 						angles = [ -0.0, 0.0, 0.0 ]
 						do_not_discard = false
 					},
@@ -210,8 +210,8 @@
 								surface_property = "metal"
 								translation_only = false
 								group_id = 0
-								hitbox_mins = [ 0.0, 0.0, -4.163941 ]
-								hitbox_maxs = [ 55.265083, 111.371033, 4.163927 ]
+								hitbox_mins = [ -4.163941, 0.000000, 0.000000 ]
+								hitbox_maxs = [ 4.163927, 55.265083, 111.371033 ]
 							},
 						]
 					},
