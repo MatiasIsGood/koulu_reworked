@@ -179,7 +179,7 @@
 					{
 						_class = "Bone"
 						name = "rural_door_1_model"
-						origin = [ 0.0, 0.0, 0.0 ]
+						origin = [ 0.000000, 0.000000, 0.000000 ]
 						angles = [ -0.0, 0.0, 0.0 ]
 						do_not_discard = false
 					},
@@ -324,8 +324,8 @@
 								surface_property = "wood"
 								translation_only = false
 								group_id = 0
-								hitbox_mins = [ 0.0, -52.000149, -4.540127 ]
-								hitbox_maxs = [ 55.853771, 51.999989, 4.540127 ]
+								hitbox_mins = [ -4.540127, 0.000000, -52.000149 ]
+								hitbox_maxs = [ 4.540127, 55.853771, 51.999989 ]
 							},
 						]
 					},
